@@ -1,9 +1,11 @@
-# OS files
 .DS_Store
 Thumbs.db
-
-# Editor settings
-.vscode/
-
-# Logs
+ehthumbs.db
+Desktop.ini
+desktop.ini
 *.log
+*.zip
+*.bak
+.env
+.idea/
+.vscode/
